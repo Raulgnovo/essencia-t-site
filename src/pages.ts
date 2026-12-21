@@ -1,4 +1,4 @@
-import { categories, categoryBySlug } from "./data/categories";
+import { categoryBySlug, visibleCategories } from "./data/categories";
 import { productBySlug, products, relatedProducts } from "./data/products";
 import { site, siteUrl } from "./data/site";
 import { button, container, sectionTitle, whatsAppButton } from "./components/common";
@@ -135,7 +135,7 @@ function categoryPages(): BuiltPage[] {
     },
   };
 
-  return categories.map((c) => {
+  return visibleCategories.map((c) => {
     const list = products.filter((p) => p.category === c.slug);
     const path = `/categorias/${c.slug}`;
     const body = `<section class="page-head">${container(
@@ -249,7 +249,7 @@ function about(): BuiltPage {
 
 function contact(): BuiltPage {
   const topics = [
-    ...categories.map((c) => ({ label: c.name, message: messages.category(c) })),
+    ...visibleCategories.map((c) => ({ label: c.name, message: messages.category(c) })),
     { label: "Presentes e kits personalizados", message: messages.gifts },
   ];
   const body = `<section class="page-head">${container(

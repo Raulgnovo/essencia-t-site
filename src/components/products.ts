@@ -1,4 +1,4 @@
-import { categories, categoryBySlug } from "../data/categories";
+import { categoryBySlug, visibleCategories } from "../data/categories";
 import { fragrances, hasPrices } from "../data/products";
 import { brl, esc, normalize } from "../lib/utils";
 import { messages } from "../lib/whatsapp";
@@ -47,7 +47,7 @@ export function productGrid(list: Product[], id = "grade-produtos"): string {
 export function productFilters(): string {
   const pills = [
     `<button type="button" class="pill is-active" data-filter-category="all" aria-pressed="true">Todos</button>`,
-    ...categories.map(
+    ...visibleCategories.map(
       (c) =>
         `<button type="button" class="pill" data-filter-category="${c.slug}" aria-pressed="false">${esc(c.name)}</button>`,
     ),

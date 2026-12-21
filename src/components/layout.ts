@@ -1,4 +1,4 @@
-import { categories } from "../data/categories";
+import { visibleCategories } from "../data/categories";
 import { site, siteUrl } from "../data/site";
 import { esc, jsonLd } from "../lib/utils";
 import { messages, whatsappUrl } from "../lib/whatsapp";
@@ -12,14 +12,14 @@ export function header(currentPath: string): string {
   const is = (p: string) => (currentPath === p ? ' aria-current="page"' : "");
   const isProducts = currentPath.startsWith("/produtos") || currentPath.startsWith("/categorias");
 
-  const dropdown = categories
+  const dropdown = visibleCategories
     .map((c) => `<li><a href="/categorias/${c.slug}">${esc(c.name)}</a></li>`)
     .join("");
 
   const mobileLinks = [
     ["/", "Início"],
     ["/produtos", "Todos os produtos"],
-    ...categories.map((c) => [`/categorias/${c.slug}`, c.name] as [string, string]),
+    ...visibleCategories.map((c) => [`/categorias/${c.slug}`, c.name] as [string, string]),
     ["/sobre", "Sobre"],
     ["/contato", "Contato"],
   ]
@@ -62,7 +62,7 @@ export function header(currentPath: string): string {
 }
 
 export function footer(): string {
-  const catLinks = categories
+  const catLinks = visibleCategories
     .map((c) => `<li><a href="/categorias/${c.slug}">${esc(c.name)}</a></li>`)
     .join("");
   return `<footer class="site-footer">
