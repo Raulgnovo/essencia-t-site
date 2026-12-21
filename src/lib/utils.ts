@@ -23,7 +23,7 @@ export const normalize = (value: string): string =>
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase();
 
-const EXTENSIONS = ["jpg", "jpeg", "png", "webp", "avif"];
+const EXTENSIONS = ["jpg", "jpeg", "png", "webp", "avif", "svg"];
 
 /**
  * Procura uma imagem por convenção de nome em /public/images/<dir>/<base>.<ext>.

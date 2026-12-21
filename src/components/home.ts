@@ -14,15 +14,15 @@ export function hero(): string {
   <div class="container hero__inner">
     <div class="hero__text">
       <p class="eyebrow">${esc(site.tagline)} · ${esc(site.location)}</p>
-      <h1 class="display hero__title" id="hero-title">Transforme pequenos momentos em <em>experiências especiais.</em></h1>
-      <p class="lead hero__lead">Descubra aromas e produtos artesanais criados para perfumar ambientes, despertar sensações e tornar cada momento ainda mais especial.</p>
+      <h1 class="display hero__title" id="hero-title">Aromas artesanais para sua casa <em>e para presentear.</em></h1>
+      <p class="lead hero__lead">Sabonetes artesanais e kits presenteáveis feitos à mão em Maringá — PR, em pequenos lotes. Envio para todo o Brasil.</p>
       <div class="hero__actions">
-        ${button({ href: "/produtos", label: "Conheça nossos produtos", icon: "arrow" })}
+        ${button({ href: "/produtos", label: "Ver produtos e preços", icon: "arrow" })}
         ${whatsAppButton(messages.contact, "Fale conosco", "outline")}
       </div>
     </div>
     <div class="hero__visual">
-      ${media({ src: heroImg, alt: "Produtos da ESSÊNCIA T: home sprays, velas e sabonetes artesanais", ratio: "tall", tone: "sand", placeholderLabel: "Foto de destaque em breve", eager: true, sizes: "(min-width: 900px) 50vw, 100vw", extraClass: "hero__media" })}
+      ${media({ src: heroImg, alt: "Produtos da ESSÊNCIA T: home sprays, velas e sabonetes artesanais", ratio: "tall", tone: "sand", placeholderLabel: "ESSÊNCIA T", eager: true, sizes: "(min-width: 900px) 50vw, 100vw", extraClass: "hero__media" })}
     </div>
   </div>
 </section>`;
@@ -47,7 +47,7 @@ export function categorySection(): string {
 
   return `<section class="section" aria-labelledby="cat-title">
   ${container(`
-    ${sectionTitle({ eyebrow: "Coleções", title: "Escolha o seu aroma", lead: "Quatro formas de levar delicadeza para o seu dia a dia.", align: "center" }).replace("<h2", '<h2 id="cat-title"')}
+    ${sectionTitle({ eyebrow: "Coleções", title: "Escolha o seu aroma", lead: "Sabonetes e kits feitos à mão, em pequenos lotes.", align: "center" }).replace("<h2", '<h2 id="cat-title"')}
     <ul class="cat-grid">${cards}</ul>
   `)}
 </section>`;
@@ -72,7 +72,7 @@ export function aboutSection(): string {
   return `<section class="section about" aria-labelledby="about-title">
   ${container(`
     <div class="about__grid">
-      <div class="about__visual">${media({ src: img, alt: "Detalhes artesanais da ESSÊNCIA T", ratio: "portrait", tone: "nude", placeholderLabel: "Foto institucional em breve" })}</div>
+      <div class="about__visual">${media({ src: img, alt: "Detalhes artesanais da ESSÊNCIA T", ratio: "portrait", tone: "nude", placeholderLabel: "ESSÊNCIA T" })}</div>
       <div class="about__text">
         <p class="eyebrow">A marca</p>
         <h2 class="display" id="about-title">Mais do que aromas, experiências.</h2>

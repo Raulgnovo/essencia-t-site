@@ -7,7 +7,7 @@ export const site = {
   slogan: "Iluminando momentos, perfumando memórias.",
   tagline: "Velas & Aromas",
   description:
-    "Home sprays, difusores de vareta, velas aromáticas e sabonetes artesanais. Produtos artesanais para perfumar ambientes e criar momentos especiais. Envio para todo o Brasil.",
+    "Sabonetes artesanais e kits presenteáveis feitos à mão em Maringá — PR, em pequenos lotes. Envio para todo o Brasil.",
   /** Somente dígitos, com DDI e DDD. */
   whatsappNumber: "5544998369737",
   whatsappDisplay: "+55 44 99836-9737",
@@ -23,7 +23,7 @@ export const site = {
  * Enquanto você não cadastrar os produtos reais, o site exibe itens de exemplo
  * (claramente marcados como "Exemplo"). Quando cadastrar os reais, ponha false.
  */
-export const SHOW_DEMO_PRODUCTS = true;
+export const SHOW_DEMO_PRODUCTS = false;
 
 /** URL pública do site, usada em canonical, sitemap e Open Graph. */
 export function siteUrl(): string {

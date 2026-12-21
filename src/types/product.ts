@@ -14,6 +14,8 @@ export interface Category {
   whatsappMessage: string;
   /** Tom do espaço reservado enquanto não houver fotografia. */
   tone: "sand" | "nude" | "greige" | "ivory";
+  /** false = categoria ainda sem catálogo real; fica fora de menu, home e filtros. */
+  active: boolean;
 }
 
 export interface Product {
